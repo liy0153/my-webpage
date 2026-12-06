@@ -99,6 +99,7 @@
     #count { color: var(--ink-soft); font-size: .9rem; margin-bottom: .8rem; }
     .project-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; }
     .project-item { background: var(--card); border: 1px solid var(--line); border-left: 6px solid var(--accent); border-radius: 14px; padding: 1.15rem 1.35rem; min-width: 0; display: flex; flex-direction: column; transition: transform .25s, box-shadow .25s; }
+    .project-item[hidden] { display: none; }
     .project-item:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
     .project-item h3 { font-size: 1.05rem; }
     .project-item p { flex: 1; font-size: .93rem; }
@@ -231,7 +232,177 @@
           <div id="filters" style="display:contents"></div>
         </div>
         <div id="count"></div>
-        <div class="project-list" id="project-list"></div>
+        <div class="project-list" id="project-list">
+
+          <article class="project-item" id="project-01" data-cat="AI·도구">
+            <span class="tag">AI·도구</span>
+            <h3>오늘의 할 일 관리</h3>
+            <p>하루 동안 해야 할 일을 정리하고 관리하는 페이지입니다.</p>
+            <a href="todo.html" target="_blank" rel="noopener">오늘의 할 일</a>
+          </article>
+
+          <article class="project-item" id="project-02" data-cat="AI·도구">
+            <span class="tag">AI·도구</span>
+            <h3>디지털 이름 도장 생성</h3>
+            <p>행정 서류 및 공문서 작성을 자주 처리하는 교사를 위한 도장 만들기</p>
+            <a href="code_artifact.html" target="_blank" rel="noopener">도장 만들기</a>
+          </article>
+
+          <article class="project-item" id="project-03" data-cat="AI·도구">
+            <span class="tag">AI·도구</span>
+            <h3>명언을 보여주는 앱 만들기</h3>
+            <p>느낀 감정을 버튼으로 누르면 그 마음에 딱 맞는 글귀를 건네주는 감정 상태별 명언 추천 앱</p>
+            <a href="code_artifact_quote.html" target="_blank" rel="noopener">명언 앱</a>
+          </article>
+
+          <article class="project-item" id="project-04" data-cat="게임·퀴즈">
+            <span class="tag">게임·퀴즈</span>
+            <h3>카드 뒤집기 게임 만들기</h3>
+            <p>카드 점수 계산, 다시 시작 기능 및 효과음이 적용된 웹 게임 제작</p>
+            <a href="kdc_card_game.html" target="_blank" rel="noopener">kdc 카드 게임</a>
+          </article>
+
+          <article class="project-item" id="project-05" data-cat="게임·퀴즈">
+            <span class="tag">게임·퀴즈</span>
+            <h3>객관식 퀴즈 앱 만들기</h3>
+            <p>정/오답 판정 및 총점 표시 기능이 포함된 4지선다형 학습 퀴즈 앱</p>
+            <a href="독도의 날 퀴즈.html" target="_blank" rel="noopener">kdc 독도 퀴즈</a>
+          </article>
+
+          <article class="project-item" id="project-06" data-cat="학습·교육">
+            <span class="tag">학습·교육</span>
+            <h3>인터랙티브 연표 만들기</h3>
+            <p>사건을 클릭하면 팝업 설명이 뜨는 깔끔한 인터랙티브 연표 제작</p>
+            <a href="조선시대 인터랙티브 연표 도서관 역사.html" target="_blank" rel="noopener">kdc 연표 보기</a>
+          </article>
+
+          <article class="project-item" id="project-07" data-cat="학습·교육">
+            <span class="tag">학습·교육</span>
+            <h3>디지털 리터러시 자기평가 레이더 차트 만들기</h3>
+            <p>학생 역량 지표 데이터를 다각형 차트로 시각화하고 사전/사후 결과를 겹쳐 비교하는 앱</p>
+            <a href="digital_literacy_radar.html" target="_blank" rel="noopener">차트 보기</a>
+          </article>
+
+          <article class="project-item" id="project-08" data-cat="학습·교육">
+            <span class="tag">학습·교육</span>
+            <h3>3D 주사위 시뮬레이터와 결과 집계 차트 만들기</h3>
+            <p>3D 회전 애니메이션 구현 및 확률 통계 표를 출력하는 앱</p>
+            <a href="주사위 확률 실험실.html" target="_blank" rel="noopener">차트 보기</a>
+          </article>
+
+          <article class="project-item" id="project-09" data-cat="게임·퀴즈">
+            <span class="tag">게임·퀴즈</span>
+            <h3>퀴즈형 반복학습 초등학생용 속담 이어서 말하기 게임</h3>
+            <p>속담의 앞 구절이 제시되면 뒷구절을 맞춰 정답을 완성하는 퀴즈 형태의 국어 어휘 학습 앱</p>
+            <a href="속담 이어 말하기 게임.html" target="_blank" rel="noopener">게임 하기</a>
+          </article>
+
+          <article class="project-item" id="project-10" data-cat="게임·퀴즈">
+            <span class="tag">게임·퀴즈</span>
+            <h3>인터랙티브 수학 연산 학습 웹 앱(수학 대모험 게임)</h3>
+            <p>게임화 요소를 결합하여 학생들이 덧셈, 뺄셈, 곱셈, 나눗셈 연산을 지루한 반복 학습이 아닌 게임처럼 즐기며 풀 수 있도록 돕는 웹 앱</p>
+            <a href="수학 대모험.html" target="_blank" rel="noopener">게임 하기</a>
+          </article>
+
+          <article class="project-item" id="project-11" data-cat="학습·교육">
+            <span class="tag">학습·교육</span>
+            <h3>초등학교 저학년 시계 읽기 연습 앱</h3>
+            <p>분침의 이동 각도에 따라 시침이 연동되어 움직이는 아날로그 시계를 보고 읽는 연습을 반복하는 초등 수학 보조 교구 웹 앱</p>
+            <a href="시계 읽기 연습.html" target="_blank" rel="noopener">연습하기</a>
+          </article>
+
+          <article class="project-item" id="project-12" data-cat="게임·퀴즈">
+            <span class="tag">게임·퀴즈</span>
+            <h3>제미나이 기반 AI 캐치마인드(그림 맞추기) 앱</h3>
+            <p>사용자가 제시어를 보고 캔버스에 그림으로 그리면 AI가 실시간으로 그림을 분석하여 정답을 추측하고 맞춰보는 대화형 그림 퀴즈 웹 앱</p>
+            <a href="https://share.gemini.google/tX2mTFYPPN1M" target="_blank" rel="noopener">게임 하기</a>
+          </article>
+
+          <article class="project-item" id="project-13" data-cat="AI·도구">
+            <span class="tag">AI·도구</span>
+            <h3>클로드 기반 칼로리를 자동 계산해주는 칼로리 앱 만들기</h3>
+            <p>음식 사진 한 장을 올리면 AI가 음식을 알아보고, 칼로리와 영양성분(탄수화물, 단백질, 지방)을 추정해 알려주는 웹 앱</p>
+            <a href="https://claude.ai/artifact/9xzLrfdaCQpqDLp2ZiLSvj" target="_blank" rel="noopener">앱 열기</a>
+          </article>
+
+          <article class="project-item" id="project-14" data-cat="AI·도구">
+            <span class="tag">AI·도구</span>
+            <h3>운동 체크리스트 앱 만들기</h3>
+            <p>앱 소개 메일의 운동 기록을 관리하는 운동 관리 앱</p>
+            <a href="https://claude.ai/artifact/9xzLrfdaCQpqDLp2ZiLSvj" target="_blank" rel="noopener">앱 열기</a>
+          </article>
+
+          <article class="project-item" id="project-15" data-cat="AI·도구">
+            <span class="tag">AI·도구</span>
+            <h3>영수증 정리 도우미 앱 만들기</h3>
+            <p>영수증 이미지를 올리면 가맹점명, 거래 일시, 금액 정보를 자동으로 추출해 표로 정리하고 엑셀 파일로 내려받을 수 있는 앱입니다.</p>
+            <a href="https://script.google.com/macros/s/AKfycbwJWSLvIufRB8IYTDfCk2HhR1grxbYNtHVF-uoO0ykT4yIRtNb8aS4ixXbHtbhjmeqW/exec" target="_blank" rel="noopener">영수증 정리 바로가기</a>
+          </article>
+
+          <article class="project-item" id="project-16" data-cat="학급 운영">
+            <span class="tag">학급 운영</span>
+            <h3>구글 시트와 연동된 학급 생일 관리 앱 만들기</h3>
+            <p>우리 반 아이들의 다가오는 생일 하이라이트, 월별 필터 및 D-Day 정렬하는 학급 생일 관리 앱</p>
+            <a href="https://script.google.com/macros/s/AKfycbzAohZv_spLKV6EX8x2S4phmB0RerFc5WzE0CMXB3ls5RdgTEja3t0aTEmzASQIgvDp/exec" target="_blank" rel="noopener">바로가기</a>
+          </article>
+
+          <article class="project-item" id="project-17" data-cat="학급 운영">
+            <span class="tag">학급 운영</span>
+            <h3>구글 시트와 연동된 비밀 우체통 앱 만들기</h3>
+            <p>웹 앱에서 입력한 고민 내용이 구글 시트에 자동 저장되고 교사 이메일로 알림이 발송되는 앱</p>
+            <a href="https://script.google.com/macros/s/AKfycbwce-GGqikA_HBZ6FH2M94dgmL_lmFHQLkZAgikwPdI2dOl9RvtWxxJ0fuGcTtL3Ybs/exec" target="_blank" rel="noopener">바로가기</a>
+          </article>
+
+          <article class="project-item" id="project-18" data-cat="학습·교육">
+            <span class="tag">학습·교육</span>
+            <h3>2D 캐릭터 이동 &amp; 작품 업로드/DB 저장이 가능한 '가상 미술관'</h3>
+            <p>방향키로 캐릭터를 조정해 작품을 감상하고, 이미지 파일 업로드 및 댓글 감상평이 DB에 저장되는 복합 2D 웹 앱</p>
+            <a href="https://script.google.com/macros/s/AKfycbzoDJ9T-rzFAZEQed3XxcheHr63irGhpBABSAaapqt1R62POqQad1oOhYy6r82yn9Er/exec" target="_blank" rel="noopener">바로가기</a>
+          </article>
+
+          <article class="project-item" id="project-19" data-cat="학습·교육">
+            <span class="tag">학습·교육</span>
+            <h3>우리 반 스마트 장보기 미션 앱 만들기</h3>
+            <p>초등학생 대상 실생활 밀착형 경제, 합리적 소비 교육 웹 앱</p>
+            <a href="우리 반 스마트 장보기 미션.html" target="_blank" rel="noopener">미션 하기</a>
+          </article>
+
+          <article class="project-item" id="project-20" data-cat="학급 운영">
+            <span class="tag">학급 운영</span>
+            <h3>단체 티셔츠 사이즈 조사 앱 만들기</h3>
+            <p>번호와 사이즈를 드롭다운으로 선택해 실시간 현황을 집계하고 엑셀로 다운로드하는 설문 앱</p>
+            <a href="#" aria-disabled="true">링크 준비 중</a>
+          </article>
+
+          <article class="project-item" id="project-21" data-cat="학급 운영">
+            <span class="tag">학급 운영</span>
+            <h3>초등학생용 '나의 활동 성향 알아보기' 앱 만들기</h3>
+            <p>초등학생의 탐구, 표현, 협력, 계획 성향을 측정하고 시각화 리포트 및 교사의 상담, 지도활동을 지원하는 데이터 연동형 웹 앱</p>
+            <a href="https://script.google.com/macros/s/AKfycbysWNiTOgzwpbQdoLrv0JbxAXPBBxaQOzB5to6ErS6oUlAVARSDGNvatiyY13PmlaRr/exec" target="_blank" rel="noopener">바로가기</a>
+          </article>
+
+          <article class="project-item" id="project-22" data-cat="학급 운영">
+            <span class="tag">학급 운영</span>
+            <h3>우리반 스마트 학급 게시판 앱 만들기</h3>
+            <p>교사와 학생이 중요한 학급 공지사항과 알림장, 학급일정을 한눈에 공유하고 실시간으로 소통하는 학급 전용 웹 앱</p>
+            <a href="#" aria-disabled="true">링크 준비 중</a>
+          </article>
+
+          <article class="project-item" id="project-23" data-cat="학급 운영">
+            <span class="tag">학급 운영</span>
+            <h3>디지털 학급 보상 상점 앱 만들기</h3>
+            <p>학생들의 칭찬 포인트를 실시간으로 관리하고 상점 아이템을 구매, 사용할 수 있는 학급 경영 웹 앱</p>
+            <a href="https://script.google.com/macros/s/AKfycbwK_YYxQF6t8iK_FoSgZR_KhkquX4waxD7UyyfpWfYLis88D8BliABJzyJwVDMzys_q7g/exec" target="_blank" rel="noopener">바로가기</a>
+          </article>
+
+          <article class="project-item" id="project-24" data-cat="학습·교육">
+            <span class="tag">학습·교육</span>
+            <h3>맞춤형 독해 지원 웹 앱(수준별 읽기 변환 프로그램) 만들기</h3>
+            <p>읽기 자료(텍스트)를 입력받아 수준별(학년별)로 변환해 주는 학생 맞춤형 독해 지원 웹 앱</p>
+            <a href="맞춤형 독해 지원 - 수준별 읽기 변환기.html" target="_blank" rel="noopener">앱 열기</a>
+          </article>
+
+        </div>
         <div class="card empty" id="empty">검색 결과가 없어요 😢</div>
       </section>
 
@@ -356,34 +527,6 @@
       // "예: 학과 사무실에서 서류 정리와 행사 준비를 도와요.",
     ];
 
-    // 🧑‍💻 프로젝트 목록 (category: 학급 운영 / 학습·교육 / 게임·퀴즈 / AI·도구)
-    const PROJECTS = [
-      { t: "오늘의 할 일 관리", d: "하루 동안 해야 할 일을 정리하고 관리하는 페이지입니다.", h: "todo.html", x: "오늘의 할 일", c: "AI·도구" },
-      { t: "디지털 이름 도장 생성", d: "행정 서류 및 공문서 작성을 자주 처리하는 교사를 위한 도장 만들기", h: "code_artifact.html", x: "도장 만들기", c: "AI·도구" },
-      { t: "명언을 보여주는 앱 만들기", d: "느낀 감정을 버튼으로 누르면 그 마음에 딱 맞는 글귀를 건네주는 감정 상태별 명언 추천 앱", h: "code_artifact_quote.html", x: "명언 앱", c: "AI·도구" },
-      { t: "카드 뒤집기 게임 만들기", d: "카드 점수 계산, 다시 시작 기능 및 효과음이 적용된 웹 게임 제작", h: "kdc_card_game.html", x: "kdc 카드 게임", c: "게임·퀴즈" },
-      { t: "객관식 퀴즈 앱 만들기", d: "정/오답 판정 및 총점 표시 기능이 포함된 4지선다형 학습 퀴즈 앱", h: "독도의 날 퀴즈.html", x: "kdc 독도 퀴즈", c: "게임·퀴즈" },
-      { t: "인터랙티브 연표 만들기", d: "사건을 클릭하면 팝업 설명이 뜨는 깔끔한 인터랙티브 연표 제작", h: "조선시대 인터랙티브 연표 도서관 역사.html", x: "kdc 연표 보기", c: "학습·교육" },
-      { t: "디지털 리터러시 자기평가 레이더 차트 만들기", d: "학생 역량 지표 데이터를 다각형 차트로 시각화하고 사전/사후 결과를 겹쳐 비교하는 앱", h: "digital_literacy_radar.html", x: "차트 보기", c: "학습·교육" },
-      { t: "3D 주사위 시뮬레이터와 결과 집계 차트 만들기", d: "3D 회전 애니메이션 구현 및 확률 통계 표를 출력하는 앱", h: "주사위 확률 실험실.html", x: "차트 보기", c: "학습·교육" },
-      { t: "퀴즈형 반복학습 초등학생용 속담 이어서 말하기 게임", d: "속담의 앞 구절이 제시되면 뒷구절을 맞춰 정답을 완성하는 퀴즈 형태의 국어 어휘 학습 앱", h: "속담 이어 말하기 게임.html", x: "게임 하기", c: "게임·퀴즈" },
-      { t: "인터랙티브 수학 연산 학습 웹 앱(수학 대모험 게임)", d: "게임화 요소를 결합하여 학생들이 덧셈, 뺄셈, 곱셈, 나눗셈 연산을 지루한 반복 학습이 아닌 게임처럼 즐기며 풀 수 있도록 돕는 웹 앱", h: "수학 대모험.html", x: "게임 하기", c: "게임·퀴즈" },
-      { t: "초등학교 저학년 시계 읽기 연습 앱", d: "분침의 이동 각도에 따라 시침이 연동되어 움직이는 아날로그 시계를 보고 읽는 연습을 반복하는 초등 수학 보조 교구 웹 앱", h: "시계 읽기 연습.html", x: "연습하기", c: "학습·교육" },
-      { t: "제미나이 기반 AI 캐치마인드(그림 맞추기) 앱", d: "사용자가 제시어를 보고 캔버스에 그림으로 그리면 AI가 실시간으로 그림을 분석하여 정답을 추측하고 맞춰보는 대화형 그림 퀴즈 웹 앱", h: "https://share.gemini.google/tX2mTFYPPN1M", x: "게임 하기", c: "게임·퀴즈" },
-      { t: "클로드 기반 칼로리를 자동 계산해주는 칼로리 앱 만들기", d: "음식 사진 한 장을 올리면 AI가 음식을 알아보고, 칼로리와 영양성분(탄수화물, 단백질, 지방)을 추정해 알려주는 웹 앱", h: "https://claude.ai/artifact/9xzLrfdaCQpqDLp2ZiLSvj", x: "앱 열기", c: "AI·도구" },
-      { t: "운동 체크리스트 앱 만들기", d: "앱 소개 메일의 운동 기록을 관리하는 운동 관리 앱", h: "https://claude.ai/artifact/9xzLrfdaCQpqDLp2ZiLSvj", x: "앱 열기", c: "AI·도구" },
-      { t: "영수증 정리 도우미 앱 만들기", d: "영수증 이미지를 올리면 가맹점명, 거래 일시, 금액 정보를 자동으로 추출해 표로 정리하고 엑셀 파일로 내려받을 수 있는 앱입니다.", h: "https://script.google.com/macros/s/AKfycbwJWSLvIufRB8IYTDfCk2HhR1grxbYNtHVF-uoO0ykT4yIRtNb8aS4ixXbHtbhjmeqW/exec", x: "영수증 정리 바로가기", c: "AI·도구" },
-      { t: "구글 시트와 연동된 학급 생일 관리 앱 만들기", d: "우리 반 아이들의 다가오는 생일 하이라이트, 월별 필터 및 D-Day 정렬하는 학급 생일 관리 앱", h: "https://script.google.com/macros/s/AKfycbzAohZv_spLKV6EX8x2S4phmB0RerFc5WzE0CMXB3ls5RdgTEja3t0aTEmzASQIgvDp/exec", x: "바로가기", c: "학급 운영" },
-      { t: "구글 시트와 연동된 비밀 우체통 앱 만들기", d: "웹 앱에서 입력한 고민 내용이 구글 시트에 자동 저장되고 교사 이메일로 알림이 발송되는 앱", h: "https://script.google.com/macros/s/AKfycbwce-GGqikA_HBZ6FH2M94dgmL_lmFHQLkZAgikwPdI2dOl9RvtWxxJ0fuGcTtL3Ybs/exec", x: "바로가기", c: "학급 운영" },
-      { t: "2D 캐릭터 이동 & 작품 업로드/DB 저장이 가능한 '가상 미술관'", d: "방향키로 캐릭터를 조정해 작품을 감상하고, 이미지 파일 업로드 및 댓글 감상평이 DB에 저장되는 복합 2D 웹 앱", h: "https://script.google.com/macros/s/AKfycbzoDJ9T-rzFAZEQed3XxcheHr63irGhpBABSAaapqt1R62POqQad1oOhYy6r82yn9Er/exec", x: "바로가기", c: "학습·교육" },
-      { t: "우리 반 스마트 장보기 미션 앱 만들기", d: "초등학생 대상 실생활 밀착형 경제, 합리적 소비 교육 웹 앱", h: "우리 반 스마트 장보기 미션.html", x: "미션 하기", c: "학습·교육" },
-      { t: "단체 티셔츠 사이즈 조사 앱 만들기", d: "번호와 사이즈를 드롭다운으로 선택해 실시간 현황을 집계하고 엑셀로 다운로드하는 설문 앱", h: "", x: "바로가기", c: "학급 운영" },
-      { t: "초등학생용 '나의 활동 성향 알아보기' 앱 만들기", d: "초등학생의 탐구, 표현, 협력, 계획 성향을 측정하고 시각화 리포트 및 교사의 상담, 지도활동을 지원하는 데이터 연동형 웹 앱", h: "https://script.google.com/macros/s/AKfycbysWNiTOgzwpbQdoLrv0JbxAXPBBxaQOzB5to6ErS6oUlAVARSDGNvatiyY13PmlaRr/exec", x: "바로가기", c: "학급 운영" },
-      { t: "우리반 스마트 학급 게시판 앱 만들기", d: "교사와 학생이 중요한 학급 공지사항과 알림장, 학급일정을 한눈에 공유하고 실시간으로 소통하는 학급 전용 웹 앱", h: "", x: "바로가기", c: "학급 운영" },
-      { t: "디지털 학급 보상 상점 앱 만들기", d: "학생들의 칭찬 포인트를 실시간으로 관리하고 상점 아이템을 구매, 사용할 수 있는 학급 경영 웹 앱", h: "https://script.google.com/macros/s/AKfycbwK_YYxQF6t8iK_FoSgZR_KhkquX4waxD7UyyfpWfYLis88D8BliABJzyJwVDMzys_q7g/exec", x: "바로가기", c: "학급 운영" },
-      { t: "맞춤형 독해 지원 웹 앱(수준별 읽기 변환 프로그램) 만들기", d: "읽기 자료(텍스트)를 입력받아 수준별(학년별)로 변환해 주는 학생 맞춤형 독해 지원 웹 앱", h: "맞춤형 독해 지원 - 수준별 읽기 변환기.html", x: "앱 열기", c: "학습·교육" }
-    ];
-
     /* =========================================================
        아래는 동작 코드 (보통 고칠 필요 없어요)
        ========================================================= */
@@ -427,32 +570,31 @@
     $("#ccc-my").innerHTML = myList(CCC_MY);
     $("#dept-my").innerHTML = myList(DEPT_MY);
 
-    // 프로젝트 목록 + 검색 + 필터
-    const cats = ["전체", ...new Set(PROJECTS.map(p => p.c))];
+    // 프로젝트 검색 + 카테고리 필터 (HTML에 직접 적은 카드를 보이거나 숨기기만 해요)
+    const cards = $$(".project-item");
+    const cats = ["전체", ...new Set(cards.map(c => c.dataset.cat))];
     let curCat = "전체";
     $("#filters").innerHTML = cats.map((c, i) => `<button class="filter${i === 0 ? " on" : ""}" type="button" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
-    function renderProjects() {
+    function applyFilter() {
       const q = $("#search").value.trim().toLowerCase();
-      const list = PROJECTS.filter(p => (curCat === "전체" || p.c === curCat) && (p.t + p.d + p.c).toLowerCase().includes(q));
-      $("#project-list").innerHTML = list.map(p => `
-        <article class="project-item">
-          <span class="tag">${esc(p.c)}</span>
-          <h3>${esc(p.t)}</h3>
-          <p>${esc(p.d)}</p>
-          ${p.h ? `<a href="${esc(p.h)}" target="_blank" rel="noopener">${esc(p.x)} ↗</a>` : `<span style="color:var(--ink-soft)">링크 준비 중</span>`}
-        </article>`).join("");
-      $("#count").textContent = `총 ${list.length}개의 프로젝트`;
-      $("#empty").style.display = list.length ? "none" : "block";
+      let n = 0;
+      cards.forEach(c => {
+        const ok = (curCat === "전체" || c.dataset.cat === curCat) && c.textContent.toLowerCase().includes(q);
+        c.hidden = !ok;
+        if (ok) n++;
+      });
+      $("#count").textContent = `총 ${n}개의 프로젝트`;
+      $("#empty").style.display = n ? "none" : "block";
     }
     $("#filters").addEventListener("click", e => {
       const b = e.target.closest(".filter"); if (!b) return;
       curCat = b.dataset.cat;
       $$(".filter").forEach(f => f.classList.toggle("on", f === b));
-      renderProjects();
+      applyFilter();
     });
-    $("#search").addEventListener("input", renderProjects);
-    renderProjects();
-    $("#stat-projects").dataset.count = PROJECTS.length;
+    $("#search").addEventListener("input", applyFilter);
+    applyFilter();
+    $("#stat-projects").dataset.count = cards.length;
 
     // 모달
     $$("[data-modal]").forEach(b => b.addEventListener("click", () => $("#" + b.dataset.modal).showModal()));
